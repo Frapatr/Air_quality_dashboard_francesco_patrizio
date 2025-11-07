@@ -1,0 +1,659 @@
+{
+    "id": "cf5af24a-021b-47a9-883c-91d4763b699d",
+    "created_at": "2021-12-27T13:34:04.286976+00:00",
+    "updated_at": null,
+    "name": "ZeroC 5",
+    "address": "Viale Europa, Cologno Monzese",
+    "site": "Stazione Acquedotto CAP",
+    "grafana_id": 50,
+    "metrics": [
+        {
+            "name": "PM10",
+            "description": "Valore limite 50 \u00b5g/m\u00b3. Per ulteriori informazioni su PM10 fare riferimento ad <a target='_blank' href='https://www.arpalombardia.it/temi-ambientali/aria/inquinanti/pm10-e-pm25/'>Arpalombardia</a>",
+            "unit_of_measurement": "\u00b5g/m\u00b3",
+            "limit": 50.0,
+            "limit_unit_of_measurement": "\u00b5g/m\u00b3",
+            "molar_mass": null,
+            "type": "pollutants",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 7.833636363636364,
+                    "max": 45.62090909090909,
+                    "average": 25.38565518824611,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 35.669999999999995,
+                    "max": 72.75454545454545,
+                    "average": 49.86658002073974,
+                    "sample_size": 263
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 3.7025000000000006,
+                    "max": 45.46727272727272,
+                    "average": 22.696225160348735,
+                    "sample_size": 263
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 3.8275000000000006,
+                    "max": 31.963636363636365,
+                    "average": 15.692272852571515,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 20.48,
+                    "max": 49.53,
+                    "average": 33.024104109274575,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 3.24,
+                    "max": 63.33250000000001,
+                    "average": 33.19908298635208,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.71,
+                    "max": 21.84454545454545,
+                    "average": 5.53422094988345,
+                    "sample_size": 260
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 5.252727272727273,
+                    "max": 32.31,
+                    "average": 15.807564087848185,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 9.65,
+                    "max": 113.01454545454544,
+                    "average": 30.161466959673106,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 15.61,
+                    "max": 57.68363636363636,
+                    "average": 38.53312922788492,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "PM2.5",
+            "description": "Per ulteriori informazioni su PM2.5 fare riferimento ad <a target='_blank' href='https://www.arpalombardia.it/temi-ambientali/aria/inquinanti/pm10-e-pm25/'>Arpalombardia</a>",
+            "unit_of_measurement": "\u00b5g/m\u00b3",
+            "limit": null,
+            "limit_unit_of_measurement": null,
+            "molar_mass": null,
+            "type": "pollutants",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 6.3572727272727265,
+                    "max": 36.56272727272727,
+                    "average": 20.5059072543618,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 28.968181818181815,
+                    "max": 57.71363636363637,
+                    "average": 39.806492030571874,
+                    "sample_size": 263
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 3.010000000000001,
+                    "max": 36.12545454545455,
+                    "average": 18.08816943196222,
+                    "sample_size": 263
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 3.1163636363636367,
+                    "max": 25.467272727272725,
+                    "average": 12.694468868070015,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 16.328181818181818,
+                    "max": 37.720909090909096,
+                    "average": 25.46219111570247,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 2.63,
+                    "max": 45.13,
+                    "average": 25.146706955046664,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.57,
+                    "max": 17.79,
+                    "average": 4.48268741258741,
+                    "sample_size": 260
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 4.258181818181818,
+                    "max": 26.25,
+                    "average": 12.823914122283433,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 7.85,
+                    "max": 91.85454545454546,
+                    "average": 24.491771435731376,
+                    "sample_size": 262
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 12.69,
+                    "max": 46.89818181818182,
+                    "average": 31.28557625497395,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "NO2",
+            "description": "Valore limite 200 \u00b5g/m\u00b3. Soglia di allarme 400 \u00b5g/m\u00b3. Per ulteriori informazioni su NO2 fare riferimento ad <a target='_blank' href='https://www.arpalombardia.it/temi-ambientali/aria/inquinanti/biossido-di-azoto/'>Arpalombardia</a>",
+            "unit_of_measurement": "ppb",
+            "limit": 200.0,
+            "limit_unit_of_measurement": "\u00b5g/m\u00b3",
+            "molar_mass": 46.0055,
+            "type": "pollutants",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 11.166666666666666,
+                    "max": 99.0,
+                    "average": 61.88448773448776,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 35.333333333333336,
+                    "max": 83.0,
+                    "average": 57.03575787638287,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 32.0,
+                    "max": 68.0,
+                    "average": 56.04468795093797,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 42.6,
+                    "max": 71.0,
+                    "average": 54.341412638287615,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 38.0,
+                    "max": 64.66666666666667,
+                    "average": 50.88565416065419,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 29.5,
+                    "max": 67.0,
+                    "average": 44.37422288359787,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 15.666666666666666,
+                    "max": 113.0,
+                    "average": 58.65621993746994,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 9.2,
+                    "max": 101.0,
+                    "average": 52.866744829244844,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 10.25,
+                    "max": 113.0,
+                    "average": 55.76397156084656,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 19.8,
+                    "max": 110.25,
+                    "average": 58.05073051948053,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "SO2",
+            "description": "Valore limite 350 \u00b5g/m\u00b3. Soglia di allarme 500 \u00b5g/m\u00b3. Per ulteriori informazioni su SO2 fare riferimento ad <a target='_blank' href='https://www.arpalombardia.it/temi-ambientali/aria/inquinanti/biossido-di-zolfo/'>Arpalombardia</a>",
+            "unit_of_measurement": "ppb",
+            "limit": 350.0,
+            "limit_unit_of_measurement": "\u00b5g/m\u00b3",
+            "molar_mass": 64.066,
+            "type": "pollutants",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 0.0,
+                    "max": 46.333333333333336,
+                    "average": 13.019898388648384,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 1.0,
+                    "max": 18.571428571428573,
+                    "average": 7.302982202982208,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 0.0,
+                    "max": 30.0,
+                    "average": 9.342897727272726,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 0.0,
+                    "max": 22.0,
+                    "average": 11.172767857142858,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 5.0,
+                    "max": 26.166666666666668,
+                    "average": 12.2152913059163,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 0.0,
+                    "max": 25.833333333333332,
+                    "average": 8.574092111592114,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.0,
+                    "max": 42.5,
+                    "average": 11.07233645983646,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 0.0,
+                    "max": 40.666666666666664,
+                    "average": 16.960631613756604,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 0.0,
+                    "max": 36.875,
+                    "average": 19.549104136604132,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 1.5,
+                    "max": 35.333333333333336,
+                    "average": 20.048765933140928,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "O3",
+            "description": "Soglia di informazione 180 \u00b5g/m\u00b3. Soglia di allarme 240 \u00b5g/m\u00b3. Per ulteriori informazioni su O3 fare riferimento ad <a target='_blank' href='https://www.arpalombardia.it/temi-ambientali/aria/inquinanti/ozono-troposferico/'>Arpalombardia</a>",
+            "unit_of_measurement": "ppb",
+            "limit": 180.0,
+            "limit_unit_of_measurement": "\u00b5g/m\u00b3",
+            "molar_mass": 48.0,
+            "type": "pollutants",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 0.0,
+                    "max": 17.1,
+                    "average": 1.7781237974987971,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 0.0,
+                    "max": 7.4,
+                    "average": 0.24487674362674366,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 0.0,
+                    "max": 3.733333333333333,
+                    "average": 0.16064243626743627,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 0.0,
+                    "max": 2.514285714285714,
+                    "average": 0.06680916305916304,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 0.0,
+                    "max": 1.4666666666666668,
+                    "average": 0.04046717171717173,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 0.0,
+                    "max": 2.466666666666667,
+                    "average": 0.2109145021645022,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.0,
+                    "max": 18.375,
+                    "average": 1.9449506974506978,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 0.0,
+                    "max": 19.0,
+                    "average": 2.465258237133236,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 0.0,
+                    "max": 22.7,
+                    "average": 2.073934583934584,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 0.0,
+                    "max": 21.4,
+                    "average": 1.4667526455026452,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "Pioggia",
+            "description": null,
+            "unit_of_measurement": "mm",
+            "limit": null,
+            "limit_unit_of_measurement": null,
+            "molar_mass": null,
+            "type": "weather",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 0.0,
+                    "max": 0.0,
+                    "average": 0.0,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 0.0,
+                    "max": 0.0,
+                    "average": 0.0,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 0.0,
+                    "max": 0.5,
+                    "average": 0.001893939393939394,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 0.0,
+                    "max": 0.0,
+                    "average": 0.0,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 0.0,
+                    "max": 0.5,
+                    "average": 0.001893939393939394,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 0.0,
+                    "max": 0.3333333333333333,
+                    "average": 0.0012626262626262625,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.0,
+                    "max": 0.5,
+                    "average": 0.001893939393939394,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 0.0,
+                    "max": 0.0,
+                    "average": 0.0,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 0.0,
+                    "max": 0.5,
+                    "average": 0.001893939393939394,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 0.0,
+                    "max": 0.0,
+                    "average": 0.0,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "Vento",
+            "description": null,
+            "unit_of_measurement": "m/s",
+            "limit": null,
+            "limit_unit_of_measurement": null,
+            "molar_mass": null,
+            "type": "weather",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 0.0,
+                    "max": 0.97,
+                    "average": 0.06729811507936506,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 0.0,
+                    "max": 1.1057142857142856,
+                    "average": 0.031119408369408373,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 0.0,
+                    "max": 1.3519999999999999,
+                    "average": 0.07858339345839344,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 0.0,
+                    "max": 0.725,
+                    "average": 0.016219696969696974,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 0.0,
+                    "max": 19.815,
+                    "average": 0.08734374999999998,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 0.0,
+                    "max": 1.3275000000000001,
+                    "average": 0.15419300144300144,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 0.0,
+                    "max": 13.21,
+                    "average": 0.22143516468800561,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 0.0,
+                    "max": 0.845,
+                    "average": 0.028873556998557003,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 0.0,
+                    "max": 19.815,
+                    "average": 0.2131464496151996,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 0.0,
+                    "max": 1.258,
+                    "average": 0.09838059163059164,
+                    "sample_size": 264
+                }
+            ]
+        },
+        {
+            "name": "Pressione atmosferica",
+            "description": null,
+            "unit_of_measurement": "hPa",
+            "limit": null,
+            "limit_unit_of_measurement": null,
+            "molar_mass": null,
+            "type": "weather",
+            "data_points": [
+                {
+                    "date": "2025-10-28",
+                    "min": 1003.16,
+                    "max": 1010.055,
+                    "average": 1007.6160487012983,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-29",
+                    "min": 1006.156,
+                    "max": 1011.91,
+                    "average": 1009.7380915404041,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-30",
+                    "min": 1004.5316666666666,
+                    "max": 1010.34,
+                    "average": 1006.9859873737369,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-10-31",
+                    "min": 1010.1599999999999,
+                    "max": 1013.6479999999999,
+                    "average": 1011.9772481060601,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-01",
+                    "min": 1011.7799999999999,
+                    "max": 1013.94,
+                    "average": 1012.975096861472,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-02",
+                    "min": 1002.9720000000001,
+                    "max": 1011.7966666666666,
+                    "average": 1007.2100235389609,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-03",
+                    "min": 1005.0749999999999,
+                    "max": 1017.9783333333334,
+                    "average": 1012.0180404942275,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-04",
+                    "min": 1017.8566666666667,
+                    "max": 1020.84,
+                    "average": 1019.2035275974031,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-05",
+                    "min": 1013.2049999999999,
+                    "max": 1019.1633333333333,
+                    "average": 1016.1585311147179,
+                    "sample_size": 264
+                },
+                {
+                    "date": "2025-11-06",
+                    "min": 1006.934,
+                    "max": 1013.1800000000001,
+                    "average": 1009.5291186868684,
+                    "sample_size": 264
+                }
+            ]
+        }
+    ]
+}
